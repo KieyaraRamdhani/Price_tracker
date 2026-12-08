@@ -1,3 +1,4 @@
+#tkinter import 
 import tkinter as tk
 
 # allowing user to enter item and price on a tkinter window
