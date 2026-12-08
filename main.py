@@ -1,8 +1,5 @@
 import tkinter as tk
 
-# Enter item and price
-
-
 # allowing user to enter item and price on a tkinter window
 
 root = tk.Tk()
@@ -19,4 +16,6 @@ price_entry.pack()
 save_button = tk.Button(root, text="Save", command=lambda: print(item_entry.get(), price_entry.get()))
 save_button.pack()
 root.mainloop()
+
+
 
