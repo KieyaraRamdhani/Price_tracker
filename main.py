@@ -14,6 +14,7 @@ price_entry.pack()
 
 #button to save the item and price
 save_button = tk.Button(root, text="Save", command=lambda: print(item_entry.get(), price_entry.get()))
+save_button= tk.Label (root, text="Item and Price saved successfully!")
 save_button.pack()
 root.mainloop()
 
